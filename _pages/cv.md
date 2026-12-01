@@ -1,24 +1,24 @@
 ---
-title: "教育与荣誉"
+title: "Education & Honors"
 permalink: /cv/
 author_profile: true
 ---
 
-## 教育背景
+## Education
 
 {% include education.html %}
 
-## 科研成果
+## Research
 
 {% include publications-list.html %}
 
-## 荣誉
+## Honors
 
 {% for honor in site.data.honors %}
 - {{ honor }}
 {% endfor %}
 
-## 证书
+## Certifications
 
 {% for certificate in site.data.certificates %}
 - {{ certificate }}

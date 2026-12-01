@@ -1,8 +1,8 @@
 ---
-title: "站点导航"
+title: "Sitemap"
 permalink: /sitemap/
 ---
 
-- [关于我]({{ '/' | relative_url }})
-- [论文]({{ '/publications/' | relative_url }})
-- [教育与荣誉]({{ '/cv/' | relative_url }})
+- [About]({{ '/' | relative_url }})
+- [Publications]({{ '/publications/' | relative_url }})
+- [Education & Honors]({{ '/cv/' | relative_url }})

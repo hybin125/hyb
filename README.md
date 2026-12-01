@@ -1,25 +1,25 @@
-# 侯彦彬的个人主页
+# Yanbin Hou's Academic Homepage
 
-访问地址：https://hybin125.github.io/hyb/
+Website: https://hybin125.github.io/hyb/
 
-基于 [Academic Pages](https://github.com/academicpages/academicpages.github.io)，保留其 Jekyll 布局、响应式导航和明暗主题。模板来源提交：`c433dbd4f9f8295b9c010e33d764699220abf83b`，许可证见 [LICENSE](LICENSE)。
+Based on [Academic Pages](https://github.com/academicpages/academicpages.github.io), preserving its Jekyll layouts, responsive navigation, and light/dark themes. Template source commit: `c433dbd4f9f8295b9c010e33d764699220abf83b`. See [LICENSE](LICENSE).
 
-## 更新内容
+## Content
 
-- 姓名、头像、联系邮箱：`_config.yml` 与 `images/profile.jpg`。
-- 首页介绍：`_pages/about.md`。
-- 教育背景：`_data/education.yml`。
-- 论文：`_publications/`，当前收录 FROD；未添加未提供的 DOI、PDF 或代码链接。
-- 荣誉与证书：`_data/honors.yml`、`_data/certificates.yml`。
-- 导航：`_data/navigation.yml`；样式微调：`_sass/_personal.scss`。
+- Site identity and contact email: `_config.yml`. The website is in English and does not display a portrait.
+- Introduction: `_pages/about.md`.
+- Education: `_data/education.yml`.
+- Publications: `_publications/`. The FROD entry does not invent a DOI, PDF, or code link.
+- Honors and certifications: `_data/honors.yml` and `_data/certificates.yml`.
+- Navigation: `_data/navigation.yml`; custom styles: `_sass/_personal.scss`.
 
-页面仅包含个人介绍、教育、科研成果和荣誉证书，不包含实习经历、项目经历或专业技能，也不上传求职简历原件与手机号。
+The public site includes an introduction, education, research publications, honors, and certifications. Internship experience, project experience, professional skills, the original job application resume, and the phone number are excluded.
 
-## 发布与本地预览
+## Deployment and Local Preview
 
-`main` 分支更新后，GitHub Actions 自动构建并部署。保留 `url: https://hybin125.github.io`、`baseurl: /hyb` 与 Pages 的 GitHub Actions 发布方式。
+Updates to `main` are built and deployed automatically through GitHub Actions. Keep `url: https://hybin125.github.io`, `baseurl: /hyb`, and the GitHub Actions publishing source in Pages settings.
 
-本地需要 Ruby、Bundler 和 Node.js：
+For local preview, install Ruby, Bundler, and Node.js, then run:
 
 ```sh
 bundle install
@@ -28,4 +28,4 @@ npm run build
 bundle exec jekyll serve
 ```
 
-打开 http://localhost:4000/hyb/ 查看。
+Open http://localhost:4000/hyb/.

@@ -7,12 +7,12 @@
 # server process.
 
 # Basic Site Settings
-locale                   : "zh-CN"
+locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "侯彦彬"
+title                    : "Yanbin Hou"
 title_separator          : "-"
-name                     : &name "侯彦彬"
-description              : &description "侯彦彬的个人学术主页，武汉理工大学计算机技术硕士研究生。"
+name                     : &name "Yanbin Hou"
+description              : &description "Yanbin Hou's academic homepage. Master's student in Computer Technology at Wuhan University of Technology."
 url                      : "https://hybin125.github.io"
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "/hyb"
@@ -23,12 +23,12 @@ repository               : "hybin125/hyb"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.jpg"
-  name             : "侯彦彬"
+  avatar           :
+  name             : "Yanbin Hou"
   pronouns         : # example: "she/her"  
-  bio              : "计算机技术硕士研究生"
+  bio              : "Master's student in Computer Technology"
   location         : 
-  employer         : "武汉理工大学"
+  employer         : "Wuhan University of Technology"
   uri              : # URL
   email            : "1252514564@qq.com"
 
@@ -143,7 +143,7 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 : "profile.jpg"
+og_image                 : "favicon-512x512.png"
 og_description           :  # Social media default site image description
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles

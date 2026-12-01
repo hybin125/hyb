@@ -1,5 +1,5 @@
 ---
-title: "论文"
+title: "Publications"
 permalink: /publications/
 author_profile: true
 ---
