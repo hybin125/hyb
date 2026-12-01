@@ -1,0 +1,9 @@
+<div class="education-list">
+{% for item in site.data.education %}
+  <section class="education-item">
+    <div class="education-heading"><h3>{{ item.school }}</h3><span class="education-period">{{ item.period }}</span></div>
+    <p class="education-degree">{{ item.degree }}{% if item.expected %}<span class="quiet"> · {{ item.expected }}</span>{% endif %}</p>
+    <p>{{ item.details }}<br>{{ item.honors }}</p>
+  </section>
+{% endfor %}
+</div>
